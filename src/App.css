@@ -1,38 +1,107 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app-title {
+  background: #ff7043;
+  color: white;
+  padding: 15px;
+  margin: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.alphabet {
+  margin: 10px 0;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.letter-btn {
+  margin: 2px;
+  padding: 8px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.letter-btn:hover {
+  background: #ff7043;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.search-bar {
+  margin: 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.search-bar input {
+  padding: 8px;
+  width: 200px;
+}
+
+.search-bar button {
+  padding: 8px;
+  margin-left: 5px;
+}
+
+.random-btn {
+  background: #ff7043;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 20px;
+}
+
+.meal-card {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.meal-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.meal-details {
+  padding: 20px;
+}
+
+.detail-img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.ingredients {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredients li {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+}
+
+.ingredients img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.back-btn {
+  margin-bottom: 15px;
+  background: #ddd;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
 }
